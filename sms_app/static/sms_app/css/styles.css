@@ -1,0 +1,126 @@
+:root {
+    font-family: Arial, sans-serif;
+    color: #172033;
+    background: #eef4ff;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(38, 60, 118, 0.12);
+    margin-bottom: 24px;
+    padding: 24px;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+.subtitle {
+    color: #60708f;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.form-control {
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid #bdc8de;
+    border-radius: 8px;
+    padding: 11px;
+    font: inherit;
+}
+
+.form-control:focus {
+    border-color: #3559c7;
+    outline: 3px solid #dce5ff;
+}
+
+.message-meta {
+    text-align: right;
+    color: #60708f;
+    margin-top: 5px;
+}
+
+.error {
+    color: #b42318;
+    margin-top: 5px;
+}
+
+.message {
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 12px;
+}
+
+.message.success {
+    background: #ecfdf3;
+    color: #067647;
+}
+
+.message.error {
+    background: #fff1f3;
+    color: #b42318;
+}
+
+button {
+    background: #3559c7;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+    padding: 12px 20px;
+}
+
+button:hover {
+    background: #29489f;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border-bottom: 1px solid #e5eaf3;
+    padding: 10px;
+    text-align: left;
+}
+
+.status {
+    border-radius: 999px;
+    padding: 4px 8px;
+}
+
+.status.submitted {
+    background: #ecfdf3;
+    color: #067647;
+}
+
+.status.failed {
+    background: #fff1f3;
+    color: #b42318;
+}
